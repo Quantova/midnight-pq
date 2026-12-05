@@ -2,6 +2,7 @@ import { hmac } from '@noble/hashes/hmac.js';
 import { sha256 } from '@noble/hashes/sha2.js';
 import { scheme } from './schemes.mjs';
 
+// Seed derived from the wallet seed by HMAC, outside BIP-32, so an exposed xpub plus a quantum adversary cannot recover child keys.
 export const deriveSeed = (walletSeed, schemeName = 'mldsa65', account = 0) => {
   const s = scheme(schemeName);
   if (!(walletSeed instanceof Uint8Array) || walletSeed.length < 32) {

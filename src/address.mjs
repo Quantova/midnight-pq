@@ -8,6 +8,7 @@ const concat = (a, b) => {
   return out;
 };
 
+// Address commits to the scheme tag and the public key under Blake2b-256, so a key of one scheme never reads as another.
 export const addressCommitment = (publicKey, schemeName = 'mldsa65') => {
   const s = scheme(schemeName);
   if (publicKey.length !== s.publicKey) {

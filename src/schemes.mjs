@@ -1,5 +1,6 @@
 import { ml_dsa65 } from '@noble/post-quantum/ml-dsa.js';
 
+// ML-DSA-65, FIPS 204 level 3. Versioned tags bind a key and a signature to the scheme and version.
 export const MLDSA65 = {
   name: 'mldsa65',
   impl: ml_dsa65,

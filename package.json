@@ -1,6 +1,6 @@
 {
   "name": "@quantovainc/midnight-pq",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Reference tooling for post quantum spending authorization, signing and consensus randomness on Midnight",
   "type": "module",
   "license": "Apache-2.0",

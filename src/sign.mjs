@@ -1,5 +1,6 @@
 import { scheme } from './schemes.mjs';
 
+// Context separates the ledger and message paths. The whole message is signed, never a digest, so strength stays that of ML-DSA.
 const CONTEXTS = { tx: 'txContext', msg: 'msgContext' };
 
 const bind = (schemeName, context, message) => {

@@ -1,6 +1,7 @@
 import { blake2b } from '@noble/hashes/blake2.js';
 import { ml_dsa65 } from '@noble/post-quantum/ml-dsa.js';
 
+// MIP-0034 certificate beacon. Epoch randomness comes from the hash of the finality certificate, which binds the committee attestations.
 const BEACON_TAG = 'midnight:mip0034-attest[v1]';
 
 const u64be = (n) => {
