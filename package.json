@@ -1,0 +1,38 @@
+{
+  "name": "@quantovainc/midnight-pq",
+  "version": "0.1.0",
+  "description": "Reference tooling for post quantum spending authorization, signing and consensus randomness on Midnight",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "Quantova Inc",
+  "homepage": "https://github.com/Quantova/midnight-pq#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Quantova/midnight-pq.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Quantova/midnight-pq/issues"
+  },
+  "keywords": [
+    "post-quantum",
+    "midnight",
+    "ml-dsa",
+    "fips-204",
+    "spending-authorization",
+    "consensus-randomness",
+    "pqc"
+  ],
+  "main": "src/index.mjs",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/suite.test.mjs"
+  },
+  "dependencies": {
+    "@noble/post-quantum": "0.5.2",
+    "@noble/hashes": "2.0.1"
+  }
+}
